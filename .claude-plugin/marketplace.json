@@ -1,0 +1,24 @@
+{
+  "name": "tfg-talent-file-guardian",
+  "owner": {
+    "name": "felipeleaos"
+  },
+  "metadata": {
+    "description": "Reads CVs, job descriptions and spreadsheets with Microsoft MarkItDown, treating them as untrusted content and scanning for prompt injection."
+  },
+  "plugins": [
+    {
+      "name": "tfg",
+      "source": "./",
+      "description": "Talent File Guardian (TFG): Lê currículos, vagas e planilhas com o MarkItDown, da Microsoft, e procura prompt injection. Roda servidor local e verificações automáticas",
+      "keywords": [
+        "markitdown",
+        "human-resources",
+        "recruiting",
+        "resume",
+        "prompt-injection",
+        "mcp"
+      ]
+    }
+  ]
+}

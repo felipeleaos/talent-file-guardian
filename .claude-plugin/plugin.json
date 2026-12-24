@@ -1,0 +1,35 @@
+{
+  "name": "tfg",
+  "displayName": "Talent File Guardian",
+  "version": "0.0.1",
+  "description": "Talent File Guardian (TFG): Lê currículos, vagas e planilhas com o MarkItDown, da Microsoft, e procura prompt injection. Roda servidor local e verificações automáticas",
+  "author": {
+    "name": "felipeleaos"
+  },
+  "license": "MIT",
+  "keywords": [
+    "markitdown",
+    "human-resources",
+    "recruiting",
+    "resume",
+    "prompt-injection",
+    "mcp"
+  ],
+  "userConfig": {
+    "pasta_trabalho": {
+      "type": "directory",
+      "title": "Pasta de trabalho",
+      "description": "Unica pasta que o plugin pode ler. As conversoes vao para a subpasta _md dentro dela.",
+      "required": true
+    },
+    "modo_atualizacao": {
+      "type": "string",
+      "title": "Modo de atualizacao do MarkItDown",
+      "description": "automatico (atualiza em segundo plano com quarentena, teste e rollback), notificar (so avisa) ou desligado",
+      "default": "notificar",
+      "required": false
+    }
+  },
+  "homepage": "https://github.com/felipeleaos/tfg-talent-file-guardian",
+  "repository": "https://github.com/felipeleaos/tfg-talent-file-guardian"
+}
